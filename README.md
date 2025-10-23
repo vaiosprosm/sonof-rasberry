@@ -2,9 +2,9 @@
 
 ## PORT - 3000
 
-### ENDPOINT - localhost:3000/index?message=on || localhost:3000/index?message=off test from browser
+### ENDPOINT - localhost:3000/index?message=on || localhost:3000/index?message=off -- test from browser
 
-### ENDPOINT WEBHOOK - rasberry_IP:3000/index?message=on || rasberry_IP:3000/index?message=off test from browser
+### ENDPOINT WEBHOOK - "rasberry_IP":3000/index?message=on || "rasberry_IP":3000/index?message=off -- test from webhook
 
 <!-- Install libraries -->
 # npm install
@@ -13,4 +13,4 @@
 # npm start 
 
 <!--  Run the sript in development -->
-# npm run dev
+<!-- # npm run dev -->
